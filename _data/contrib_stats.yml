@@ -1,4 +1,4 @@
-generated: "2026-12-09"
+generated: "2026-12-10"
 stats:
   simonsobs/sotodlib:
     prs_opened: 59
@@ -7,7 +7,7 @@ stats:
   simonsobs/socs:
     prs_opened: 7
     issues_opened: 6
-    reviews: 10
+    reviews: 11
   simonsobs/sodetlib:
     prs_opened: 18
     issues_opened: 13
